@@ -1,0 +1,25 @@
+SamAccountName,FirstName,LastName,Department,Title,Groups
+ahassan,Amr,Hassan,IT,IT Support Specialist,GG-IT-Full;DL-IT
+helpdesk.admin,Helpdesk,Admin,IT,Help Desk Administrator,GG-IT-Full;DL-IT
+msalem,Mona,Salem,HR,HR Manager,GG-HR-Full;DL-HR
+ynasser,Yara,Nasser,HR,HR Coordinator,GG-HR-Read;DL-HR
+kibrahim,Karim,Ibrahim,Finance,Finance Manager,GG-Finance-Full;DL-Finance
+sfarouk,Sara,Farouk,Finance,Accountant,GG-Finance-Full;DL-Finance
+habdel,Huda,Abdelrahman,Finance,Payroll Officer,GG-Finance-Read;DL-Finance
+omahmoud,Omar,Mahmoud,Sales,Sales Manager,GG-Sales-Full;DL-Sales
+lmustafa,Laila,Mustafa,Sales,Sales Representative,GG-Sales-Read;DL-Sales
+tadnan,Tamer,Adnan,Sales,Sales Representative,GG-Sales-Read;DL-Sales
+ngamal,Nour,Gamal,Sales,Account Executive,GG-Sales-Full;DL-Sales
+dkhalil,Dina,Khalil,Sales,Sales Representative,GG-Sales-Read;DL-Sales
+rfathy,Rana,Fathy,Operations,Operations Manager,GG-Operations-Full;DL-Operations
+hsamir,Hossam,Samir,Operations,Warehouse Supervisor,GG-Operations-Full;DL-Operations
+eshaaban,Eman,Shaaban,Operations,Logistics Coordinator,GG-Operations-Read;DL-Operations
+wmostafa,Wael,Mostafa,Operations,Fleet Coordinator,GG-Operations-Read;DL-Operations
+maziz,Mariam,Aziz,Operations,Inventory Clerk,GG-Operations-Read;DL-Operations
+felsayed,Fady,Elsayed,IT,System Administrator,GG-IT-Full;DL-IT
+sabdelrahman,Salma,Abdelrahman,HR,Recruiter,GG-HR-Read;DL-HR
+ghanna,George,Hanna,Finance,Financial Analyst,GG-Finance-Read;DL-Finance
+izaki,Inas,Zaki,Sales,Sales Representative,GG-Sales-Read;DL-Sales
+botman,Bassam,Otman,Operations,Driver Coordinator,GG-Operations-Read;DL-Operations
+nadel,Nadine,Adel,Marketing,Marketing Specialist,GG-Sales-Read;DL-Sales
+zshawky,Ziad,Shawky,IT,Junior Developer,GG-IT-Full;DL-IT
