@@ -1,0 +1,7 @@
+TicketId,Opened,Requester,Category,Priority,Summary,Status,Resolution
+NG-1001,2026-12-01 09:14,lmustafa,Password reset,P2,Password reset + lockout for Laila Mustafa after phone change,Resolved,"Caller verified, account unlocked, temporary password set, MFA re-registration required in Entra ID."
+NG-1002,2026-12-01 11:02,sfarouk,Access request,P3,Add sfarouk to GG-Finance-Full (approval NG-1022),Resolved,Membership added per manager approval; effective after next logon.
+NG-1003,2026-12-02 08:41,habdel,Network,P2,"""Internet is down"" on CLIENT02 - APIPA address",Resolved,DHCP service stopped on DC01 after update reboot; restarted and set to Automatic; lease renewed.
+NG-1004,2026-12-02 13:27,wmostafa,Account lockout,P2,Account locks every ~20 minutes on CLIENT03,Resolved,Stale SMB credential in Credential Manager; cleared with cmdkey; lockouts stopped.
+NG-1005,2026-12-03 10:05,hr,Onboarding,P3,New hire Ziad Shawky (IT) starts Monday,Closed,Account provisioned from users.csv via New-LabUsers.ps1; MFA and first-login checklist completed.
+NG-1006,2026-12-03 15:52,dkhalil,Printing,P3,Sales printer queue stuck on CLIENT01,Resolved,Errored job cleared on DC01 and spooler restarted; queue drained; test page OK.
