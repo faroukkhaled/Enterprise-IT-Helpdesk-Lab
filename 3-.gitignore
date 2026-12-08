@@ -1,0 +1,7 @@
+# Local scratch and exports
+*.log
+*.tmp
+scratch/
+exports/
+.DS_Store
+Thumbs.db
